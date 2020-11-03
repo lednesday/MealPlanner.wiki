@@ -1,0 +1,1 @@
+This page contains records of our meetings, which help give some insight on how we managed the project.
