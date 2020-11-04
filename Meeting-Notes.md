@@ -11,7 +11,7 @@ Cooks sign up for certain meals (Tuesday dinner, Wednesday breakfast)	(Lindsay)
 
 	def add_cook (cook_id) -> list of Days now has cook_id added to Meals
 
-Cooks input menu items (Salad: bean salad   Main course: Macaroni and cheese)	(Maxine)
+Cooks input menu items (Salad: bean salad   Main course: Macaroni and cheese)	(Max)
 
 	def input_meal (Meal) -> 
 
@@ -39,12 +39,12 @@ front end layout (html, css, javascript (Jinja))
 
 Antonio: continue with backend
 Lindsay: front end, continue with backend
-Maxine: continue with backend
+Max: continue with backend
 Bria: Flask
 
 For the next week:
-Antonio: learn about MongoDB, JSON, etc. and how to integrate with backend, with help from Maxine
-Lindsay and Maxine: continue to flesh out backend, classes
+Antonio: learn about MongoDB, JSON, etc. and how to integrate with backend, with help from Max
+Lindsay and Max: continue to flesh out backend, classes
 Bria: get /something/ running on a server - Once a webpage is up, Lindsay start tricking it out
 
 For now, let's not worry about multiple users (passwords, login, etc.) - just do the website for one person for now
