@@ -22,4 +22,8 @@ into databases, particularly how to work with MongoDB.
 
 # Bria
 
-Sample Text
+Nov 4, 2020:
+Worked with Lindsay to get the web page up and running on the flask server. Had a minor bug with the Jinja template inheritance, but it was recovered by adding quotations to base.html in the inheritance call.
+
+Nov 5, 2020:
+Completed the code to save the plan name, start date, and end date in their own text files. Also saved the breakfast, lunch, dinner, and snacks checkboxes as True or False variables. 
