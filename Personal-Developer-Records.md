@@ -2,7 +2,9 @@ This page is for developers to keep track of what we have been working on as tim
 
 # Lindsay
 
-Week 1: Following our first meeting on Wednesday 10/28, our team started work on backend; Antonio on user creation of a Mealplan, me on adding Cooks to Meals, and Maxine on adding Dishes to Meals. 
+### Week 1
+
+Following our first meeting on Wednesday 10/28, our team started work on backend; Antonio on user creation of a Mealplan, me on adding Cooks to Meals, and Max on adding Dishes to Meals. 
 
 I made a Cook class (and a User class for later use, although for our first prototype we're not worrying about multiple users) and started on some functions to add and remove Cooks from Meals. My work was modeled on Antonio's work with the Day and Meal classes and related functions and methods. 
 
@@ -18,11 +20,15 @@ I also made base.html and index.html (the idea for base.html comes from the abov
 
 # Antonio
 
-Sample Text
+### November 2
+
+File data_mongo.py added. It is a revision from the entry.py and helpers.py. This new version use exclusively mongodb, eliminating the need to use classes. It is easier to use for now but may get more complicated as more details are added (cooks, recipes).
+
+Added: Preview_structure.png - How one day record in mongo looks like.
 
 # Max
 
-## First half week: Oct 28 to Nov 1, 2020:
+### First half week: Oct 28 to Nov 1, 2020:
 
 The first days, we met to decide the structure of our program. I was to write the function (or functions) that would allow menu items to be input into a
 Meal. However, Antonio realized that for the app to be functional, we would need to store all the information in a Database.
@@ -31,8 +37,8 @@ After this, I decided to leave that for the time being, and instead would look i
 
 # Bria
 
-Nov 4, 2020:
+### Nov 4, 2020:
 Worked with Lindsay to get the web page up and running on the flask server. Had a minor bug with the Jinja template inheritance, but it was recovered by adding quotations to base.html in the inheritance call.
 
-Nov 5, 2020:
+### Nov 5, 2020:
 Completed the code to save the plan name, start date, and end date in their own text files. Also saved the breakfast, lunch, dinner, and snacks checkboxes as True or False variables. 
