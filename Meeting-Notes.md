@@ -75,3 +75,7 @@ Antonio and Max will keep working on expanding the backend - adding recipes as a
 Antonio will keep adding functions; Max will look over the code and add classes
 
 Week's focus: get all of the pieces working together
+
+# 11/6/2020 Notes
+
+Today, we spent our meeting session verifying what we all had done so far, and trying to work out how to connect all the pieces, such that the database could connect with the front-end display.
