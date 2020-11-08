@@ -35,6 +35,14 @@ Meal. However, Antonio realized that for the app to be functional, we would need
 
 After this, I decided to leave that for the time being, and instead would look into databases, particularly how to work with MongoDB.
 
+### Nov 2 - 4, 2020:
+
+With my new MongoDB knowledge, and some helpful examples Antonio pushed to the repo, I created a Dish and Cook class to replace the placeholder strings, and I also modified the Day and Meal classes to account for this change. After this, we could create Dish and Cook objects and put them into the database, and I added some methods to output their names for display purposes.
+
+### Nov 6-8
+
+After our meeting on Friday, we decided we wanted to make sure that the database and the display on the front-end could communicate, so we spent that session examining what we had and how to tie it together. After Antonio got it running, he asked me to test it on Ubuntu. After we confirmed it works, we moved on to trying to get a format working for Dish recipes.
+
 # Bria
 
 ### Nov 4, 2020:
