@@ -78,4 +78,28 @@ Week's focus: get all of the pieces working together
 
 # 11/6/2020 Notes
 
-Today, we spent our meeting session verifying what we all had done so far, and trying to work out how to connect all the pieces, such that the database could connect with the front-end display.
+General discussion of front-end layout, backend organization of data, where we are and possible enhancements. The bulk of tonight's work was on getting the backend and the frontend to communicate.
+
+Bria did some on-the-spot revisions to use our testentry.html form. Antonio will work this evening to get the backend working with the data that's entered in testentry.html form. Lindsay will rough out a testdisplay.html form tonight or by midmorning tomorrow that will display data that comes from the database. And we're all working to clean up the main branch of the repo! We want to keep our working codebase in the mealPlannerApp directory. Max continues to put our old notes into the GitHub wiki.
+
+# 11/9/2020 Notes
+
+To get MVP:
+
+1: push latest backend to main branch, mealPlannerApp directory (Antonio and Max) - DONE!
+2: Adjust data structure so Mealplan is an object with a title and an array of Days (Max)
+3: get Flask routes for index (home), newplan, signup, editmenu (Bria)
+4: sketch out design for editmenu page (Antonio, Lindsay)
+5: refine home page: landing, about us, plan selector (Lindsay)
+6: write JavaScript stuff for web pages; refine web pages (Max, Lindsay)
+7: get home, newplan, signup, editmenu actually working together with backend (all of us?)
+8: host on Heroku 
+
+And meanwhile…
+work on more menu functionality
+work on document styling (CSS)
+
+If we have time
+user login, custom URL
+more recipe functionality
+
