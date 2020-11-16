@@ -43,6 +43,14 @@ With my new MongoDB knowledge, and some helpful examples Antonio pushed to the r
 
 After our meeting on Friday, we decided we wanted to make sure that the database and the display on the front-end could communicate, so we spent that session examining what we had and how to tie it together. After Antonio got it running, he asked me to test it on Ubuntu. After we confirmed it works, we moved on to trying to get a format working for Dish recipes.
 
+### Nov 9-11
+
+We decided that we wanted to have multiple Mealplanner objects, so I made a basic MealPlan object that Antonio later took and expanded.
+
+### Nov 12-15
+
+After we had a meeting to regroup and relocate ourselves on the same page again, we began planning out the outline of the application. We decided on a Welcome page, a Meal Planner creation page, a Modification page, and pages to add cooks and dishes. I've been working on writing some functions to prepare our linking with the front-end so that once the pages are designed, we can send dishes and cooks over to the database.
+
 # Bria
 
 ### Nov 4, 2020:
