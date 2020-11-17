@@ -18,6 +18,20 @@ Over the weekend I felt stuck on the backend until we figure out how we're stori
 
 I also made base.html and index.html (the idea for base.html comes from the above tutorial), put them in a templates directory, and figured out how to push just those items to our main branch. I also made a virtual environment on my machine that should come in handy when we host on Heroku.
 
+### Week 2
+
+With the flurry of work on the backend, I thought it would be better and less confusing if I focus my attention on the front end. I made a basic html entry form and display form at Antonio's request for backend/frontend integration testing. I also roughed in a CSS stylesheet and got it working with base.html. While I waited for frontend/backend integration, I started working through MDN lessons on web forms, modifying my base.html and CSS stylesheet as I learned.
+
+### Week 3
+
+I worked some more on the stylesheet and wrote html templates for creating a meal plan and for cooks to signup and enter menu items: newplan.html and signup.html. Unfortunately, signup.html relies on receiving information from the backend, and I couldn't figure out how that was happening, so I couldn't really see what signup.html would look like with real data in it. From there, I ran into some frustrating problems. Tuesday morning I could no longer run flask. Then I got confused about all the different branches in our git repo. Things seemed to be changing faster than I could keep track of. So since I felt like I really couldn't proceed developing the frontend html templates, I re-worked the styling: created a new and better template and did some more revisions with the stylesheet. I also wrote a better index.html. But most of my time was spent trying to figure out what git branch I should be on, why I couldn't run flask any longer, deleting my local files and cloning from the repo again at my teammate's suggestion, installing pymongo and other requirements over and over at another teammate's suggestion, etc. Finally on Friday night we got things working on a branch (it turned out I needed to install mongodb in a different way), and we were working to get a working branch with all of our work functioning together moved to our main branch. Our plan (I thought) was to get help from our professor on Monday to finish that process, and then finally I could get back to work on the html documents.
+
+### Week 4
+
+Turns out the plan apparently wasn't to meet with our professor. But Monday night we got a sort of working version on our main branch. It sort of works in that it can read information in from newplan.html to the database, but my webpages (e.g. signup.html) can't pull information in from the backend. I asked for a description of the way the data is organized when it's passed from the backend (so I can use it that way in Jinja templates), and to add some kind of database query into our flask routes for the different pages that need backend information to display.
+
+
+
 # Antonio
 
 ### November 2
