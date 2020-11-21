@@ -103,3 +103,46 @@ If we have time
 user login, custom URL
 more recipe functionality
 
+# 11/12/2020 Notes
+
+We did a check-in because of difficulties tying the back-end and front-end work together.
+Max will be our build master / project manager - thank you Max!!!
+In order to get our code base back into the mealPlannerApp directory, Antonio's going to make a branch and delete everything that looks unnecessary, etc. Then tomorrow when we meet at 5, our first task will be to work on merging that branch into main together.
+Our next task will be to work on routes.py and put in routes for all of the webpages that we intend to have in the final product, even if some of them are stubs right now.
+Hopefully once we've done that, we'll all be able to run flask! But if instead some things are broken, hopefully we can debug tomorrow and get all the pieces working together.
+Depending on how things go tomorrow, we may try to meet with our professor on Monday for a bit of guidance.
+
+# 11/13/2020 Notes
+
+We continued our discussion from the day before, trying to synchronize again.
+
+# 11/16/2020 Notes
+
+We got our repo tidied up so that what we have in the main branch finally works!
+Lindsay needs to know that structure of the data in order to continue work on the front end. Antonio will work on that tonight.
+Also, Lindsay needs to know how information is passed into flask routes from the backend, or else have that part coded in.
+
+We don't seem to need to meet with our professor, since things started coming together smoothly
+
+# 11/19/2020 Notes
+
+Brief meeting before class to make sure we're ready to present; discussion of pulling everything together.
+
+# 11/20/2020 Notes
+
+Recipe: different steps for instructions, or one long string? Decision: one long string
+Put ingredients on one row. Represent in backend as list of tuples
+Antonio may look into pulldown/text field functionality, but for now we'll just go with pull-downs.
+If someone isn't on the pull-down, then they can go to new cook form to enter
+A and M may be able to make it so that pull-downs with menu items and cooks are specific to a given meal plan
+We need another html template for recipe display - Bria will work on this
+Bria will also work on fixing up recipe.html
+
+Bria has our app up on Heroku! Yay! But the database isn't functioning yet.
+But it's not linked to our repo yet, so what's there is an older cloned version.
+Lindsay will try to get Heroku hooked up with our repo (since it's Lindsay's GitHub)
+Lindsay will work on user documentation
+
+After the setbacks of last week, including Lindsay's issues with the application (Due to a weird failure from Git to update the files as needed), we seem to be on track to getting an MVP. It is a bit scaled down from what we originally intended; Probably one week more or two of time and we could have gotten some more ambitious parts working.
+
+
