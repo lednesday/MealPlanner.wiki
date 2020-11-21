@@ -65,6 +65,10 @@ We decided that we wanted to have multiple Mealplanner objects, so I made a basi
 
 After we had a meeting to regroup and relocate ourselves on the same page again, we began planning out the outline of the application. We decided on a Welcome page, a Meal Planner creation page, a Modification page, and pages to add cooks and dishes. I've been working on writing some functions to prepare our linking with the front-end so that once the pages are designed, we can send dishes and cooks over to the database.
 
+## Week of Nov 16-20
+
+The functions are ready to go. I am ready to work on linking the page templates for cook and dish with their respective classes and databases through Flask. I also plan on actually getting some documentation written up, since we have a clear idea of what the final product (at least for the deadline) will look like.
+
 # Bria
 
 ### Nov 4, 2020:
