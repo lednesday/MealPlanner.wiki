@@ -76,3 +76,6 @@ Worked with Lindsay to get the web page up and running on the flask server. Had 
 
 ### Nov 5, 2020:
 Completed the code to save the plan name, start date, and end date in their own text files. Also saved the breakfast, lunch, dinner, and snacks checkboxes as True or False variables. 
+
+### Nov 20, 2020:
+Deployed the Meal Planner App onto Heroku. It is not functional on Heroku because our Mongodb Atlas database needs to be set up and connected with the app. 
