@@ -29,15 +29,23 @@ File data_mongo.py added. It is a revision from the entry.py and helpers.py. Thi
 Added: Preview_structure.png - How one day record in mongo looks like.
 
 ###  - 10-13-20:
+We decided to use classes to create dictionaries to get the data ready for storage. It may seem that doing just pure functions to control the data in and out of mongodb would be better, but to extend the project, classes comes along handy.
+I manage to put all the folder structures as we wanted after studying an example code. I deleted the __init__.py and route.py while copying the whole code from route.py to app.py. I changed the flask variable from mealPlannerApp to app. On line 26 in app.py, I found "# mealPlanner.config["TEXT_IMPORT"] = "./static/uploads", which I guess it was used for project1 and I don't what is its function, so I commented it out.
+I moved the "app = Flask(__name__)" (line 10) from the old __ini__.py and changed "app.run(debug=True)" on line 98 from mealPlanner to app. I left the folder Database and its files since they are needed to test the current state of the program. Tested in Windows, Mac, and Ubuntu.
 
-I manage to put all the folders structures as we wanted after studying an example code. I deleted the __init__.py and route.py while copying the whole code from route.py to app.py. I changed the flask variable from mealPlannerApp to app. In line 26 in app.py, I found "# mealPlanner.config["TEXT_IMPORT"] = "./static/uploads", which I guess it was used for project1 and I don't what is its function, so I commented it out.
-I moved the "app = Flask(__name__)" (line 10) from the old __ini__.py and changed "app.run(debug=True)" in line 98 from mealPlanner to app. I left the folder Database and its files since they are needed to test the current state of the program. Tested in Windows, Mac and Ubuntu.
+* the program needs to have installed MongoDB (different than pymongo).  https://www.mongodb.com/try/download/community
 
-* the program needs to have installed mongodb (different than pymongo).  https://www.mongodb.com/try/download/community
-
-To run it (with the droping list, for now) you need to:
-  - Go to the top folder and run recipe_database.py and cook_database.py that are in the Databse folder (to add test data to be displayed in the drop lists).
+To run it (with the dropping list, for now) you need to:
+  - Go to the top folder and run recipe_database.py and cook_database.py that are in the Database folder (to add test data to be displayed in the drop lists).
   - Go to mealplannerapp folder and run "flask run" and see the result on the browser.
+
+###10-17-20
+Still working on the database, I am developing the mealplanner database, which holds one meal planner for several days (each of which holds meals, cooks, and dishes). Started connecting the database with flask and getting some data from the website to the database and viceversa. 
+
+### 10-20-20
+I have been working on the signup page to give it some functionality, like be able to add info from the same page, delete, etc. I worked on some of the  javascript parts of signup page. Added droplist pulling data from the database. i.e It will show you the name of all the people registered as cooks for the selected mealplanner.
+
+
 
 # Max
 
