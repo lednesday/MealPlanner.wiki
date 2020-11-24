@@ -92,11 +92,14 @@ I joined the group and we had our first meeting in order to get me up to speed w
 ### Nov. 2:
 I created the meal planner app. It is called mealPlannerApp. It has a routes.py file for all of the routes in the app. It has a requirements file called requirements.txt that contains everything that needs to be installed to run the app. It also has an __init__.py file that initiates the app. 
 
-### Nov 4, 2020:
+### Nov 4:
 Lindsay was also designated to work on the front end so we met over zoom to get the web page up and running on the flask server. Since she wanted to learn Javascript and Jinja it was decided that she would make the webpages and I would handle connecting them to flask and grabbing all of the user input to work with the backend. We had a minor bug with the Jinja template inheritance, but it was recovered by adding quotations to base.html in the inheritance call in the subsequent HTML pages.
 
-### Nov 5, 2020:
+### Nov 5:
 On this date I completed the code to save the plan name, start date, and end date. They were saved in their own textfiles. I also saved the breakfast, lunch, dinner, and snacks checkboxes as True or False variables. 
+
+### Nov 6: 
+During the meeting I got testentry.html route running so that they could begin testing their code.
 
 
 ### Week 3 Nov. 9 - Nov. 15
@@ -115,10 +118,10 @@ During this week I began looking into how to host our app on Heroku. Since we ar
 ### Nov. 19:
 I created my own Mongodb Atlas account and set up a database to switch our app over to when it is time to deploy on Heroku. I also created a new Heroku app named meal-planner-app1 and created a Procfile. 
 
-### Nov 20, 2020:
+### Nov 20:
 Deployed the Meal Planner App onto Heroku. It is not connected to our github because I am not the administrator, so I just cloned it fot the time being. It is also not functional on Heroku because our Mongodb Atlas database needs to be set up and connected with the app. 
 
-### Nov. 21, 2020:
+### Nov. 21:
 I updated the recipe.html page so that it now has an add ingredients button, so you can add more ingredients to a recipe. Also Antonio mentioned that he needed a text box for the meal plan name in order to add the recipe to the correct meal plan so I added that too. 
 The formatting for the add ingredients button is still incorrect and when I add a new ingredient it clears out the previous entered ingredients. Those bugs still need to be worked out. 
 
