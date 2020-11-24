@@ -76,6 +76,10 @@ After we had a meeting to regroup and relocate ourselves on the same page again,
 
 The functions are ready to go. I am ready to work on linking the page templates for cook and dish with their respective classes and databases through Flask. I also plan on actually getting some documentation written up, since we have a clear idea of what the final product (at least for the deadline) will look like.
 
+### Nov 22-24
+
+Aided Antonio and Bria with some final bug screening and patching, and helped get everything ready and connected for the final product. I also spent most of Monday (23rd) writing up documentation, now that we have a final version of the app.
+
 # Bria
 
 ### Nov 4, 2020:
