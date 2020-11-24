@@ -82,7 +82,7 @@ Aided Antonio and Bria with some final bug screening and patching, and helped ge
 
 # Bria
 
-###Week 1: Oct 28th - Nov 1
+### Week 1: Oct 28th - Nov 1
 
 ### Oct 28th:
 I joined the group and we had our first meeting in order to get me up to speed with what they were planning. Since I had the most experience with Flask and Heroku I was designated to work on the front end. 
