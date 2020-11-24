@@ -82,11 +82,52 @@ Aided Antonio and Bria with some final bug screening and patching, and helped ge
 
 # Bria
 
+###Week 1: Oct 28th - Nov 1
+
+### Oct 28th:
+I joined the group and we had our first meeting in order to get me up to speed with what they were planning. Since I had the most experience with Flask and Heroku I was designated to work on the front end. 
+
+### Week 2 Nov. 2 - Nov. 8:
+
+### Nov. 2:
+I created the meal planner app. It is called mealPlannerApp. It has a routes.py file for all of the routes in the app. It has a requirements file called requirements.txt that contains everything that needs to be installed to run the app. It also has an __init__.py file that initiates the app. 
+
 ### Nov 4, 2020:
-Worked with Lindsay to get the web page up and running on the flask server. Had a minor bug with the Jinja template inheritance, but it was recovered by adding quotations to base.html in the inheritance call.
+Lindsay was also designated to work on the front end so we met over zoom to get the web page up and running on the flask server. Since she wanted to learn Javascript and Jinja it was decided that she would make the webpages and I would handle connecting them to flask and grabbing all of the user input to work with the backend. We had a minor bug with the Jinja template inheritance, but it was recovered by adding quotations to base.html in the inheritance call in the subsequent HTML pages.
 
 ### Nov 5, 2020:
-Completed the code to save the plan name, start date, and end date in their own text files. Also saved the breakfast, lunch, dinner, and snacks checkboxes as True or False variables. 
+On this date I completed the code to save the plan name, start date, and end date. They were saved in their own textfiles. I also saved the breakfast, lunch, dinner, and snacks checkboxes as True or False variables. 
+
+
+### Week 3 Nov. 9 - Nov. 15
+
+### Nov. 12:
+I added the outline of routes for index.html, newplan.html, signup.html to routes.py.
+
+### Nov. 13:
+We decided to condense my code from routes.py to the app.py that Antonio had been coding in. So we deleted routes.py and kept app.py. The information in __init__.py and my version of app.py were also put in to Antonio's version of app.py. So those three files became one. 
+
+### Week 4 Nov. 16 - Nov. 20
+
+### Nov 16 - 18:
+During this week I began looking into how to host our app on Heroku. Since we are using Mongodb I would have to figure out how to create a mongodb atlas account and set up a database. 
+
+### Nov. 19:
+I created my own Mongodb Atlas account and set up a database to switch our app over to when it is time to deploy on Heroku. I also created a new Heroku app named meal-planner-app1 and created a Procfile. 
 
 ### Nov 20, 2020:
-Deployed the Meal Planner App onto Heroku. It is not functional on Heroku because our Mongodb Atlas database needs to be set up and connected with the app. 
+Deployed the Meal Planner App onto Heroku. It is not connected to our github because I am not the administrator, so I just cloned it fot the time being. It is also not functional on Heroku because our Mongodb Atlas database needs to be set up and connected with the app. 
+
+### Nov. 21, 2020:
+I updated the recipe.html page so that it now has an add ingredients button, so you can add more ingredients to a recipe. Also Antonio mentioned that he needed a text box for the meal plan name in order to add the recipe to the correct meal plan so I added that too. 
+The formatting for the add ingredients button is still incorrect and when I add a new ingredient it clears out the previous entered ingredients. Those bugs still need to be worked out. 
+
+### Nov. 22:
+Antonio figured out how to fix those bugs. So now that those are fixed I worked on getting that information and stored the plan name, recipe name, and servings saved as variables. The ingredients are saved as a list of tuples, and the directions allergens, and special restrictions were saved as variables as well.
+
+I figured out how to connect the database to our app and am now waiting for the final version of the app so I can connect the database and test it to make sure it is working properly. 
+
+### Week 5 Nov. 23 - Nov. 25
+
+### Nov. 23:
+During our meeting I wrote a route for the displayrecipe.html page so Lindsay could begin editing that page. 
