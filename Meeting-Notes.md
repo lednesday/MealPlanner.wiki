@@ -145,4 +145,6 @@ Lindsay will work on user documentation
 
 After the setbacks of last week, including Lindsay's issues with the application (Due to a weird failure from Git to update the files as needed), we seem to be on track to getting an MVP. It is a bit scaled down from what we originally intended; Probably one week more or two of time and we could have gotten some more ambitious parts working.
 
+# 11/23/2020 Notes
 
+One last meeting before deadline. We made sure we had things ready to go by tomorrow's deadline, and made a list of things to do before midnight tomorrow.
