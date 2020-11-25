@@ -20,6 +20,10 @@ Got stuck because of needing to install MongoDB but not knowing it and also unab
 
 Monday night we got a sort of working version on our main branch. It can read information in from newplan.html to the database, but webpages (e.g. signup.html) can't pull information in from the backend yet. Worked on signup.html, drafted recipe.html and cook.html but got hung up on adding items one at a time. Found some javascript that only kind of worked. Did some more cosmetic changes with CSS.
 
+### Week 5
+
+Worked through entire site, page by page, and made a list of things to be tidied up. Tidied them up; mostly cosmetic changes, improvements to the CSS stylesheet, copy editing the webpages, etc. Wrote user guide, front end testing checklist, and usage section of README. 
+
 # Antonio
 
 ### November 2
